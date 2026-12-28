@@ -6,7 +6,7 @@
 ## 👤 Author
 
 **Muhammad Shoaib Ahmed**
-FA24-BCS-044 | Section BCS-4A
+Section BCS-4A
 BS Computer Science, COMSATS University Islamabad — Wah Campus
 
 ---
@@ -398,7 +398,7 @@ CloudExify Cybersecurity Internship 2026
 
 Completed by:
 Muhammad Shoaib Ahmed
-FA24-BCS-044 , Section BCS-4A
+Section BCS-4A
 BS Computer Science, COMSATS University Islamabad (Wah Campus)
 
 ---
@@ -406,7 +406,7 @@ BS Computer Science, COMSATS University Islamabad (Wah Campus)
 # Cryptography & Password Security — Month 1 Project 2
 
 **CloudExify Cybersecurity Internship 2026**
-Muhammad Shoaib Ahmed — FA24-BCS-044 — Section BCS-4A
+Muhammad Shoaib Ahmed — Section BCS-4A
 
 ---
 
